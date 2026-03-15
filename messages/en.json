@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "home": "Home",
+    "collection": "Collection",
+    "tryOn": "Virtual Try-On",
+    "about": "About"
+  },
+  "home": {
+    "heroTitle": "Discover Your Perfect Look",
+    "heroSubtitle": "Premium wigs crafted for confidence and elegance. Try before you buy with our AI-powered virtual fitting.",
+    "heroCta": "Explore Collection",
+    "heroTryCta": "Try On Now",
+    "featuredTitle": "Featured Styles",
+    "featuredSubtitle": "Curated selections for every occasion",
+    "howItWorksTitle": "How It Works",
+    "howItWorksSubtitle": "Three simple steps to your new look",
+    "step1Title": "Browse & Select",
+    "step1Desc": "Explore our curated collection of premium wigs",
+    "step2Title": "Upload Your Photo",
+    "step2Desc": "Take a selfie or upload a photo of yourself",
+    "step3Title": "See Your New Look",
+    "step3Desc": "Our AI technology shows you exactly how it looks",
+    "ctaTitle": "Ready to Transform?",
+    "ctaSubtitle": "Start your virtual try-on experience today",
+    "ctaButton": "Get Started"
+  },
+  "gallery": {
+    "title": "Our Collection",
+    "subtitle": "Find your signature style",
+    "all": "All",
+    "filterBy": "Filter by style",
+    "tryOn": "Try On",
+    "viewDetails": "View Details",
+    "noResults": "No wigs found in this category"
+  },
+  "detail": {
+    "tryOn": "Try This Style",
+    "buy": "Purchase Now",
+    "backToCollection": "Back to Collection",
+    "category": "Category",
+    "price": "Price"
+  },
+  "tryOn": {
+    "title": "Virtual Try-On",
+    "subtitle": "See how this style looks on you",
+    "selectWig": "Select a Wig",
+    "selectWigDesc": "Choose a wig from our collection to try on",
+    "uploadPhoto": "Upload Your Photo",
+    "uploadPhotoDesc": "Take a selfie or upload a photo",
+    "takePhoto": "Take a Selfie",
+    "uploadFile": "Upload Photo",
+    "dragDrop": "or drag and drop your photo here",
+    "supportedFormats": "JPG, PNG up to 10MB",
+    "processing": "Creating your look...",
+    "processingDesc": "Our AI is generating your virtual try-on",
+    "resultTitle": "Your New Look",
+    "buyNow": "Buy This Style",
+    "tryAnother": "Try Another Style",
+    "retake": "Retake Photo",
+    "cameraError": "Unable to access camera. Please check permissions.",
+    "capture": "Capture",
+    "switchCamera": "Switch Camera"
+  },
+  "footer": {
+    "tagline": "Premium wigs for the modern individual",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "rights": "All rights reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "back": "Back",
+    "close": "Close"
+  }
+}

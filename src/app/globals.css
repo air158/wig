@@ -1,26 +1,103 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-forest: #1B3A2D;
+  --color-forest-light: #2D5A45;
+  --color-gold: #C9A84C;
+  --color-gold-light: #D4BC6A;
+  --color-cream: #FAF7F0;
+  --color-cream-dark: #F0EBE0;
+  --color-slate: #2D2D2D;
+  --color-sage: #8B9E8B;
+  --color-sage-light: #A8B8A8;
+
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+  color: var(--color-slate);
+  background-color: var(--color-cream);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: var(--color-forest);
+  color: var(--color-cream);
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+.btn-primary:hover {
+  background-color: var(--color-forest-light);
+}
+
+.btn-gold {
+  display: inline-block;
+  background-color: var(--color-gold);
+  color: var(--color-slate);
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+.btn-gold:hover {
+  background-color: var(--color-gold-light);
+}
+
+.btn-outline {
+  display: inline-block;
+  border: 2px solid var(--color-forest);
+  color: var(--color-forest);
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+.btn-outline:hover {
+  background-color: var(--color-forest);
+  color: var(--color-cream);
+}
+
+.card {
+  background-color: white;
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--color-cream-dark);
+  overflow: hidden;
+  transition: box-shadow 0.3s;
+}
+.card:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  color: var(--color-forest);
+  text-align: center;
+  font-weight: 700;
+}
+
+.section-subtitle {
+  color: var(--color-sage);
+  text-align: center;
+  margin-top: 0.5rem;
+  font-size: 1.125rem;
+}
+
+@media (min-width: 768px) {
+  .section-title {
+    font-size: 2.5rem;
+  }
 }

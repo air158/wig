@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "home": "首页",
+    "collection": "产品系列",
+    "tryOn": "虚拟试戴",
+    "about": "关于我们"
+  },
+  "home": {
+    "heroTitle": "发现您的完美造型",
+    "heroSubtitle": "精心打造的高端假发，为您带来自信与优雅。通过AI虚拟试戴，购买前先体验。",
+    "heroCta": "探索系列",
+    "heroTryCta": "立即试戴",
+    "featuredTitle": "精选款式",
+    "featuredSubtitle": "为每个场合精心挑选",
+    "howItWorksTitle": "使用方法",
+    "howItWorksSubtitle": "三步轻松体验新造型",
+    "step1Title": "浏览选择",
+    "step1Desc": "探索我们精心策划的高端假发系列",
+    "step2Title": "上传照片",
+    "step2Desc": "自拍或上传您的照片",
+    "step3Title": "查看效果",
+    "step3Desc": "AI技术让您直观感受佩戴效果",
+    "ctaTitle": "准备好变身了吗？",
+    "ctaSubtitle": "今天就开始您的虚拟试戴体验",
+    "ctaButton": "开始体验"
+  },
+  "gallery": {
+    "title": "产品系列",
+    "subtitle": "找到属于您的标志性风格",
+    "all": "全部",
+    "filterBy": "按风格筛选",
+    "tryOn": "试戴",
+    "viewDetails": "查看详情",
+    "noResults": "该分类暂无产品"
+  },
+  "detail": {
+    "tryOn": "试戴这款",
+    "buy": "立即购买",
+    "backToCollection": "返回系列",
+    "category": "分类",
+    "price": "价格"
+  },
+  "tryOn": {
+    "title": "虚拟试戴",
+    "subtitle": "看看这款假发在您身上的效果",
+    "selectWig": "选择假发",
+    "selectWigDesc": "从我们的系列中选择一款假发试戴",
+    "uploadPhoto": "上传照片",
+    "uploadPhotoDesc": "自拍或上传照片",
+    "takePhoto": "自拍",
+    "uploadFile": "上传照片",
+    "dragDrop": "或将照片拖放到此处",
+    "supportedFormats": "支持 JPG、PNG，最大 10MB",
+    "processing": "正在生成您的造型...",
+    "processingDesc": "AI正在为您生成虚拟试戴效果",
+    "resultTitle": "您的新造型",
+    "buyNow": "购买这款",
+    "tryAnother": "试试其他款式",
+    "retake": "重新拍照",
+    "cameraError": "无法访问相机，请检查权限设置。",
+    "capture": "拍照",
+    "switchCamera": "切换摄像头"
+  },
+  "footer": {
+    "tagline": "为现代人打造的高端假发",
+    "quickLinks": "快速链接",
+    "contact": "联系我们",
+    "rights": "版权所有",
+    "privacy": "隐私政策",
+    "terms": "服务条款"
+  },
+  "common": {
+    "loading": "加载中...",
+    "error": "出了点问题",
+    "retry": "重试",
+    "back": "返回",
+    "close": "关闭"
+  }
+}

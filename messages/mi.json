@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "home": "Kāinga",
+    "collection": "Kohinga",
+    "tryOn": "Whakamātau Mariko",
+    "about": "Mō Mātou"
+  },
+  "home": {
+    "heroTitle": "Kimihia Tō Āhua Tino Pai",
+    "heroSubtitle": "He makawe kounga tiketike mō te māia me te ātaahua. Whakamātauria i mua i te hoko mā tā mātou hangarau AI.",
+    "heroCta": "Tirohia te Kohinga",
+    "heroTryCta": "Whakamātauria Ināianei",
+    "featuredTitle": "Ngā Kāhua Kōwhiri",
+    "featuredSubtitle": "He kōwhiringa mō ia wā",
+    "howItWorksTitle": "Me Pēhea te Mahi",
+    "howItWorksSubtitle": "E toru ngā hipanga māmā ki tō āhua hou",
+    "step1Title": "Tirohia & Kōwhiria",
+    "step1Desc": "Tirohia tā mātou kohinga makawe kounga tiketike",
+    "step2Title": "Tukuna Tō Whakaahua",
+    "step2Desc": "Tangohia he whakaahua, tukuna rānei tētahi whakaahua",
+    "step3Title": "Tirohia Tō Āhua Hou",
+    "step3Desc": "Ka whakaatuhia e tā mātou hangarau AI te āhua tūturu",
+    "ctaTitle": "Kua Rite Koe ki te Huri?",
+    "ctaSubtitle": "Tīmataria tō wheako whakamātau mariko ināianei",
+    "ctaButton": "Tīmata"
+  },
+  "gallery": {
+    "title": "Tā Mātou Kohinga",
+    "subtitle": "Kimihia tō kāhua motuhake",
+    "all": "Katoa",
+    "filterBy": "Tātaritia mā te kāhua",
+    "tryOn": "Whakamātauria",
+    "viewDetails": "Tirohia ngā Taipitopito",
+    "noResults": "Kāore he makawe i tēnei wāhanga"
+  },
+  "detail": {
+    "tryOn": "Whakamātauria Tēnei Kāhua",
+    "buy": "Hokona Ināianei",
+    "backToCollection": "Hoki ki te Kohinga",
+    "category": "Wāhanga",
+    "price": "Utu"
+  },
+  "tryOn": {
+    "title": "Whakamātau Mariko",
+    "subtitle": "Tirohia te āhua o tēnei kāhua ki a koe",
+    "selectWig": "Kōwhiria he Makawe",
+    "selectWigDesc": "Kōwhiria he makawe mai i tā mātou kohinga",
+    "uploadPhoto": "Tukuna Tō Whakaahua",
+    "uploadPhotoDesc": "Tangohia he whakaahua, tukuna rānei",
+    "takePhoto": "Tangohia he Whakaahua",
+    "uploadFile": "Tukuna Whakaahua",
+    "dragDrop": "tōia mai, tukuna mai rānei tō whakaahua ki konei",
+    "supportedFormats": "JPG, PNG tae noa ki te 10MB",
+    "processing": "Kei te hanga i tō āhua...",
+    "processingDesc": "Kei te hanga tā mātou AI i tō whakamātau mariko",
+    "resultTitle": "Tō Āhua Hou",
+    "buyNow": "Hokona Tēnei Kāhua",
+    "tryAnother": "Whakamātauria Tētahi Atu",
+    "retake": "Tangohia Anō",
+    "cameraError": "Kāore e taea te uru ki te kāmera. Tirohia ngā whakaaetanga.",
+    "capture": "Hopua",
+    "switchCamera": "Hurihia te Kāmera"
+  },
+  "footer": {
+    "tagline": "He makawe kounga tiketike mō te tangata o nāianei",
+    "quickLinks": "Hononga Tere",
+    "contact": "Whakapā Mai",
+    "rights": "Ngā mōtika katoa kua rahuitia",
+    "privacy": "Kaupapahere Tūmataiti",
+    "terms": "Ngā Ture Ratonga"
+  },
+  "common": {
+    "loading": "Kei te uta...",
+    "error": "He hapa kua puta",
+    "retry": "Ngana Anō",
+    "back": "Hoki",
+    "close": "Katia"
+  }
+}
